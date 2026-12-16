@@ -1,0 +1,11 @@
+{
+    "name": "sevimoglu35/paytr-iframe",
+    "description": "PayTR iFrame API için bağımlılıksız PHP yardımcı sınıfı: token, sepet, iframe URL ve bildirim (callback) hash doğrulama.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["paytr", "payment", "odeme", "sanal-pos", "iframe", "php", "turkey"],
+    "authors": [{ "name": "Hakan Sevimoğlu", "homepage": "https://hakansevimoglu.net" }],
+    "require": { "php": ">=8.0", "ext-curl": "*", "ext-json": "*" },
+    "autoload": { "psr-4": { "Sevimoglu\\PayTR\\": "src/" } },
+    "scripts": { "test": "php tests/test.php" }
+}
